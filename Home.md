@@ -21,7 +21,6 @@ Supported Formats:
 
 Images:
 - PNG ⇄ JPG
-- HEIC → PNG/JPG
 - PNG/JPG → WEBP
 - TIFF → PNG/JPG
 
