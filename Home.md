@@ -14,7 +14,6 @@ Technologies used:
 - JavaFX – UI framework
 - JDBC + SQLite – database for conversion history
 - FFmpeg – audio and video conversion
-- ExecutorService – multithreading
 - Apache PDFBox / ImageIO – image and PDF processing
 3. Core Functionality
 Supported Formats:
